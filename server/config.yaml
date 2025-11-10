@@ -1,0 +1,4 @@
+start_month: 2025-08  # Start month for the simulation
+end_month: 2025-10 # End month for the simulation
+symbol: BTCUSDT # Trading pair symbol
+interval: 1m # Time interval for the candles
